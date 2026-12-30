@@ -1,18 +1,18 @@
 {
   "region": "Valle de Santiago, Guanajuato",
-  "fecha_actualizacion": "29 de diciembre de 2026",
+  "fecha_actualizacion": "30 de diciembre de 2026",
   "combustibles": {
     "diesel": {
       "tipo_combustible": "Diesel",
       "region": "Valle de Santiago, Guanajuato",
       "moneda": "MXN",
-      "precio_promedio": 26.97,
+      "precio_promedio": 27.01,
       "precio_minimo": 26.79,
-      "precio_maximo": 27.0,
+      "precio_maximo": 27.25,
       "estaciones_muestreadas": 7,
       "estaciones_lista": 7,
-      "fecha_actualizacion": "29 de diciembre de 2026",
-      "actualizado_iso": "2026-12-29T20:39:05.516739",
+      "fecha_actualizacion": "30 de diciembre de 2026",
+      "actualizado_iso": "2026-12-30T23:47:11.999084",
       "fuente": "CNE/SENER",
       "nota": "Promedio de 7 estaciones en Valle de Santiago. Fuente: CNE/SENER. Confirme en su gasolinera antes de cargar."
     },
@@ -25,8 +25,8 @@
       "precio_maximo": 24.0,
       "estaciones_muestreadas": 7,
       "estaciones_lista": 7,
-      "fecha_actualizacion": "29 de diciembre de 2026",
-      "actualizado_iso": "2026-12-29T20:39:05.521172",
+      "fecha_actualizacion": "30 de diciembre de 2026",
+      "actualizado_iso": "2026-12-30T23:47:12.003705",
       "fuente": "CNE/SENER",
       "nota": "Promedio de 7 estaciones en Valle de Santiago. Fuente: CNE/SENER. Confirme en su gasolinera antes de cargar."
     },
@@ -34,13 +34,13 @@
       "tipo_combustible": "Gasolina Premium",
       "region": "Valle de Santiago, Guanajuato",
       "moneda": "MXN",
-      "precio_promedio": 29.39,
+      "precio_promedio": 29.44,
       "precio_minimo": 28.9,
       "precio_maximo": 29.99,
       "estaciones_muestreadas": 6,
       "estaciones_lista": 7,
-      "fecha_actualizacion": "29 de diciembre de 2026",
-      "actualizado_iso": "2026-12-29T20:39:05.525739",
+      "fecha_actualizacion": "30 de diciembre de 2026",
+      "actualizado_iso": "2026-12-30T23:47:12.009283",
       "fuente": "CNE/SENER",
       "nota": "Promedio de 6 estaciones en Valle de Santiago. Fuente: CNE/SENER. Confirme en su gasolinera antes de cargar."
     }

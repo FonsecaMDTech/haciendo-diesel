@@ -2,13 +2,13 @@
   "tipo_combustible": "Gasolina Premium",
   "region": "Valle de Santiago, Guanajuato",
   "moneda": "MXN",
-  "precio_promedio": 29.39,
+  "precio_promedio": 29.44,
   "precio_minimo": 28.9,
   "precio_maximo": 29.99,
   "estaciones_muestreadas": 6,
   "estaciones_lista": 7,
-  "fecha_actualizacion": "29 de diciembre de 2026",
-  "actualizado_iso": "2026-12-29T20:39:05.525739",
+  "fecha_actualizacion": "30 de diciembre de 2026",
+  "actualizado_iso": "2026-12-30T23:47:12.009283",
   "fuente": "CNE/SENER",
   "nota": "Promedio de 6 estaciones en Valle de Santiago. Fuente: CNE/SENER. Confirme en su gasolinera antes de cargar."
 }
